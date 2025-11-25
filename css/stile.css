@@ -1,0 +1,191 @@
+/* ==== FUENTES ==== */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* ==== COLORES PREMIUM SPA ==== */
+:root {
+    --rosa: #f7c6d9;
+    --lila: #d9c3f7;
+    --azul: #c3e4f7;
+    --morado: #a855f7;
+    --blanco: #ffffff;
+    --sombra: rgba(0,0,0,0.12);
+}
+
+/* ==== BODY ==== */
+body {
+    background: linear-gradient(135deg, var(--rosa), var(--lila), var(--azul));
+    background-size: 400% 400%;
+    animation: fondo 15s ease infinite;
+    padding-top: 100px;
+}
+
+/* Animación fondo pastel */
+@keyframes fondo {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* ==== NAV ==== */
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: var(--blanco);
+    box-shadow: 0 4px 15px var(--sombra);
+    padding: 10px 0;
+    z-index: 999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+/* TARJETAS DE PROMOCIONES */
+.contenedor {
+    width: 90%;
+    max-width: 1100px;
+    margin: 50px auto;
+    text-align: center;
+}
+
+.cards {
+    margin-top: 40px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 18px;
+    border: 2px solid #f6c3e5;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    transition: 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    background: #ffe6fa;
+    border-color: #c75ccc;
+}
+
+.promo-precio {
+    margin-top: 10px;
+    font-weight: 600;
+    color: #6b2e7f;
+}
+
+.promo-precio span {
+    color: #7e22ce;
+    font-size: 1.1rem;
+}
+
+.logo {
+    width: 65px;
+    margin-right: 20px;
+}
+
+/* Logo */
+nav img {
+    height: 50px;
+    filter: drop-shadow(0 2px 4px rgba(0,0,0,0.2));
+    transition: 0.3s ease;
+}
+
+nav img:hover {
+    transform: scale(1.1);
+}
+
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    list-style: none;
+    gap: 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #555;
+    font-weight: 600;
+    padding: 8px 15px;
+    border-radius: 12px;
+    transition: 0.3s ease, background 0.3s;
+}
+
+nav ul li a:hover {
+    background: var(--lila);
+    color: white;
+    transform: translateY(-3px);
+    box-shadow: 0 4px 10px var(--sombra);
+}
+
+/* ==== CONTENEDOR ==== */
+.contenedor {
+    width: 90%;
+    max-width: 900px;
+    margin: auto;
+    padding: 25px;
+    background: var(--blanco);
+    border-radius: 20px;
+    box-shadow: 0 5px 20px var(--sombra);
+    animation: fadeUp 0.7s ease;
+}
+
+/* Animación entrada */
+@keyframes fadeUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* ==== TITULOS ==== */
+h1, h2 {
+    text-align: center;
+    margin-bottom: 15px;
+    color: #555;
+}
+
+/* ==== GALERÍA ==== */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+}
+
+.grid img {
+    width: 100%;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px var(--sombra);
+    transition: 0.3s ease;
+}
+
+.grid img:hover {
+    transform: scale(1.06);
+}
+
+/* ==== BOTON ==== */
+.boton {
+    display: block;
+    width: fit-content;
+    margin: 25px auto 0;
+    padding: 12px 25px;
+    background: var(--morado);
+    color: white;
+    border-radius: 15px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s ease;
+    box-shadow: 0 5px 15px var(--sombra);
+}
+
+.boton:hover {
+    transform: scale(1.08);
+    background: #7e22ce;
+}
